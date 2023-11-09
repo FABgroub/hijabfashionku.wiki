@@ -1,0 +1,1 @@
+wajib hukumnya untuk selalu konfirmasi setiap progres di "groub"
